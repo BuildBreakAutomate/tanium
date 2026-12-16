@@ -12,13 +12,13 @@ PowerShell scripts, sensors, and tooling developed during real Tanium implementa
 
 ## What's Here
 
-| Folder | Typical Problems | Write-Up |
+| Tool | Typical Problems | Write-Up |
 |---|---|---|
-| [`security/iis-nemesiis-threat-hunting`](security/iis-nemesiis-threat-hunting) | Patching IIS is not proof it was never exploited. Core packages hunt for NemesIIS exposure, IIS2Bleed indicators, machine key configuration, and web root anomalies, and `Get-IISThreatHuntResults` reports the conclusions as a sensor. | [Beyond the Patch](https://buildbreakautomate.com/insights/beyond-the-patch-hunting-for-nemesiis-and-iis2bleed-with-tanium/) |
-| [`system/Get-UptimeDetails.ps1`](system/Get-UptimeDetails.ps1) | Reboot compliance that trusts an uptime Fast Startup never reset. Reconciles three uptime sources and reports boot type and the last true cold boot. | [A Brief History of (Up)Time](https://buildbreakautomate.com/insights/a-brief-history-of-uptime/) |
-| [`system/New-EventLogQuery.ps1`](system/New-EventLogQuery.ps1) | An issue that needs Windows event log sleuthing on every endpoint, not one at a time. A sensor with flexible filtering. | [Investigating Windows Events at Scale](https://buildbreakautomate.com/insights/investigating-windows-events-at-scale/) |
-| [`provision/Get-ProvisionCacheStatus.ps1`](provision/Get-ProvisionCacheStatus.ps1) | Browsing endpoint folders to see whether Provision OS bundles downloaded. Returns the status of each bundle file in the cache. | [Gathering Provision Cache Status](https://buildbreakautomate.com/insights/gathering-tanium-provision-cache-status-with-a-sensor/) |
-| [`system/Get-NemesIISIndicators.ps1`](system/Get-NemesIISIndicators.ps1), [`system/Invoke-NemesIISScan.ps1`](system/Invoke-NemesIISScan.ps1) | Earlier versions (1.0.0) of the NemesIIS sensor and scan. The threat hunt suite above carries the current ones. | |
+| [**IIS Threat Hunt Suite**](security/iis-nemesiis-threat-hunting) | Patching IIS is not proof it was never exploited. Core packages hunt for NemesIIS exposure, IIS2Bleed indicators, machine key configuration, and web root anomalies, and `Get-IISThreatHuntResults` reports the conclusions as a sensor. | [Beyond the Patch](https://buildbreakautomate.com/insights/beyond-the-patch-hunting-for-nemesiis-and-iis2bleed-with-tanium/) |
+| [`Get-UptimeDetails`](system/Get-UptimeDetails.ps1) | Reboot compliance that trusts an uptime Fast Startup never reset. Reconciles three uptime sources and reports boot type and the last true cold boot. | [A Brief History of (Up)Time](https://buildbreakautomate.com/insights/a-brief-history-of-uptime/) |
+| [`New-EventLogQuery`](system/New-EventLogQuery.ps1) | An issue that needs Windows event log sleuthing on every endpoint, not one at a time. A sensor with flexible filtering. | [Investigating Windows Events at Scale](https://buildbreakautomate.com/insights/investigating-windows-events-at-scale/) |
+| [`Get-ProvisionCacheStatus`](provision/Get-ProvisionCacheStatus.ps1) | Browsing endpoint folders to see whether Provision OS bundles downloaded. Returns the status of each bundle file in the cache. | [Gathering Provision Cache Status](https://buildbreakautomate.com/insights/gathering-tanium-provision-cache-status-with-a-sensor/) |
+| [`Get-NemesIISIndicators`](system/Get-NemesIISIndicators.ps1), [`Invoke-NemesIISScan`](system/Invoke-NemesIISScan.ps1) | Earlier versions (1.0.0) of the NemesIIS sensor and scan. The threat hunt suite above carries the current ones. | |
 
 ## Using These
 

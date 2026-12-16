@@ -4,8 +4,8 @@
   <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/></pattern></defs>
   <rect width="1280" height="200" rx="14" fill="url(#bg)"/><rect width="1280" height="200" rx="14" fill="url(#g)"/>
   <rect clip-path="url(#clip)" width="6" height="200" fill="#f59e0b"/>
-  <text x="64" y="62" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Fira Code', monospace" font-size="15" letter-spacing="3" fill="#f59e0b" font-weight="600">BUILD BREAK AUTOMATE / TANIUM</text>
+  <text x="64" y="62" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Fira Code', monospace" font-size="17" letter-spacing="3" fill="#f59e0b" font-weight="600">BUILD BREAK AUTOMATE / TANIUM</text>
   <text x="62" y="118" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff">Sensors, packages, and PowerShell.</text>
   <rect x="64" y="142" width="72" height="4" rx="2" fill="#f59e0b"/>
-  <text x="156" y="150" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">Built from real Tanium deployments, for the problems that fall outside the easy path.</text>
+  <text x="156" y="152" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#94a3b8">Built from real Tanium deployments, for the problems that fall outside the easy path.</text>
 </svg>
